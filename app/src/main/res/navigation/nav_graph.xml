@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/firstFragment">
+
+    <fragment
+        android:id="@+id/firstFragment"
+        android:name="com.morde.githubrepoexplorerr.presentation.FirstFragment"
+        android:label="FirstFragment" >
+        <action
+            android:id="@+id/action_firstFragment_to_repositoriesFragment"
+            app:destination="@id/repositoriesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/repositoriesFragment"
+        android:name="com.morde.githubrepoexplorerr.presentation.RepositoriesFragment"
+        android:label="RepositoriesFragment">
+        <argument
+            android:name="repoName"
+            app:argType="string"/>
+        <argument
+            android:name="repoOwner"
+            app:argType="string"/>
+        <argument
+            android:name="repoDesc"
+            app:argType="string"/>
+        <argument
+            android:name="repoStars"
+            app:argType="integer"/>
+        <argument
+            android:name="repoForks"
+            app:argType="integer"/>
+        <argument
+            android:name="repoOpenIssues"
+            app:argType="integer"/>
+        <argument
+            android:name="repoUpdateDate"
+            app:argType="string"/>
+    </fragment>
+</navigation>
